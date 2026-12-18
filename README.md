@@ -1,4 +1,10 @@
-# Vitra — tutorial: um launcher próprio para Smart TV Samsung (Tizen) com o Claude Code
+# Vitra — TV Samsung (2018 até 2021)
+
+**Tutorial: um launcher próprio para Smart TV Samsung (Tizen) com o Claude Code**
+
+> **Compatibilidade:** testado de verdade só na **UN50NU7100 (2018, Tizen 4.0)**. TVs Samsung de 2018 a 2021
+> (Tizen 4.0 a 6.0) usam o mesmo Modo Desenvolvedor e o mesmo tipo de app web, então devem funcionar —
+> mas confirme no seu modelo. O código evita recursos que o navegador antigo do Tizen 4 não tem.
 
 Este repositório conta, passo a passo, como um launcher "Liquid Glass" chamado **Vitra** foi criado, instalado e testado
 numa Smart TV Samsung **UN50NU7100** (2018, Tizen 4.0) usando o **Claude Code** num Mac — e o que dá e o que não dá para fazer.
