@@ -42,7 +42,23 @@ simplificado e o fundo é a ilustração do tema).</sub>
 | Abrir os apps instalados a partir do Vitra | ✅ |
 | Abrir as fontes (HDMI) da Samsung | ✅ (atalho para a barra da Samsung) |
 
-## Passo a passo
+## Faça o seu: os 5 prompts para preencher
+
+Quer repetir o projeto na sua TV? Use os prompts-modelo, na ordem. Troque os trechos `[entre colchetes]`
+pelos dados da sua TV e cole cada um no Claude Code, só avançando quando a etapa anterior terminar.
+
+1. [Prompt 1 — Preparação e conexão com a TV](prompts/modelo/01-preparacao-e-conexao.md)
+2. [Prompt 2 — Investigação das possibilidades do sistema detectado](prompts/modelo/02-investigacao.md)
+3. [Prompt 3 — Desenvolvimento da interface Liquid Glass](prompts/modelo/03-interface-liquid-glass.md)
+4. [Prompt 4 — Instalação, integração e testes](prompts/modelo/04-instalacao-integracao-testes.md)
+5. [Prompt 5 — Revisão, otimização e entrega final](prompts/modelo/05-revisao-otimizacao-entrega.md)
+
+Os prompts funcionam também para Android TV / Google TV e outros sistemas: o Prompt 1 identifica o sistema e
+escolhe o método oficial (SDB no Tizen, ADB no Android TV).
+
+## Passo a passo (como foi feito na UN50NU7100)
+
+Abaixo, os prompts exatamente como foram usados neste projeto, com os dados da TV já preenchidos.
 
 Cada etapa tem o **prompt completo** que foi colado no Claude Code (pasta [`prompts/`](prompts/)).
 Troque os trechos `[entre colchetes]` pelos dados da sua TV.
