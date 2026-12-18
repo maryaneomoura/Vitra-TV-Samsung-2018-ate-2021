@@ -1,0 +1,3 @@
+Papéis de parede (opcional): coloque fotos JPEG 1920x1080 com estes nomes
+lago-estrelado.jpg, lua-montanha.jpg, planeta-vermelho.jpg, lago-montanhas.jpg, barco.jpg, canion.jpg, mar.jpg
+e escolha em Configurações → Papel de parede. Sem as fotos, o Vitra usa a ilustração do tema.

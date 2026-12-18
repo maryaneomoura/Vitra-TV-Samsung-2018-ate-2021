@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitra</title>
+<link rel="stylesheet" href="css/vitra.css?v=23">
+</head>
+<body>
+<div id="stage">
+  <!-- Background -->
+  <canvas id="bg" width="1920" height="1080"></canvas>
+  <div id="ambient"></div>
+  <div id="shade"></div>
+
+  <!-- Header: Clock -->
+  <header id="clock"><div id="time"></div><div id="date"></div></header>
+  <!-- Header: pesquisa, Wi-Fi, perfil -->
+  <div id="topbar">
+    <button class="tb" id="tbSearch" data-z="top" data-i="0" aria-label="Pesquisar"></button>
+    <button class="tb" id="tbWifi" data-z="top" data-i="1" aria-label="Conexão"></button>
+    <button class="tb" id="tbProfile" data-z="top" data-i="2" aria-label="Perfil"><span id="avatar"></span></button>
+  </div>
+
+  <!-- Sidebar -->
+  <nav id="side" class="glass"><div id="sideList"></div></nav>
+
+  <main id="home">
+    <!-- MainBanner + CarouselIndicators -->
+    <section id="hero">
+      <img class="hero-img" id="heroA" alt=""><img class="hero-img" id="heroB" alt="">
+      <div class="hero-shade"></div>
+      <div class="hero-tx">
+        <div id="heroBrand"></div>
+        <h1 id="heroTitle"></h1>
+        <p id="heroSub"></p>
+      </div>
+      <button id="heroBtn" data-z="hero" data-i="0"><i></i><span id="heroCta"></span></button>
+      <div id="heroDots"></div>
+      <div id="heroCredit"></div>
+    </section>
+
+    <!-- WeatherCard -->
+    <section id="wx" class="glass warm side-card" data-z="cards" data-i="0">
+      <div id="wxNow">
+        <div id="wxCity"></div>
+        <div id="wxMain"><div id="wxIcon"></div><div id="wxTemp"></div></div>
+        <div id="wxDesc"></div>
+        <div id="wxRange"></div>
+      </div>
+      <div id="wxSep"></div>
+      <div id="wxHours"></div>
+      <div id="wxSun"></div>
+      <div id="wxFoot"></div>
+    </section>
+    <!-- InputCard -->
+    <section id="inp" class="glass warm side-card" data-z="cards" data-i="1">
+      <div id="inpHead"><i></i><span>Entradas</span></div>
+      <div id="inpMain"><i class="dev"></i><span id="inpName"></span><i class="chev"></i></div>
+      <div id="inpDev"></div>
+    </section>
+
+    <!-- ApplicationsSection -->
+    <h2 id="tApps" class="row-title">Seus Aplicativos</h2>
+    <div id="appsWrap" class="rowwrap"><div id="appsRow" class="row"></div></div>
+
+    <!-- ContinueWatchingSection -->
+    <h2 id="tCont" class="row-title">Continuar assistindo</h2>
+    <div id="contWrap" class="rowwrap"><div id="contRow" class="row"></div></div>
+  </main>
+
+  <!-- Páginas do menu (Apps, Filmes e Séries, TV ao Vivo, Jogos, Música, SettingsPage) -->
+  <section id="page" class="glass">
+    <header class="pg-head"><h1 id="pgTitle"></h1><span id="pgSub"></span></header>
+    <div id="pgClip"><div id="pgBody"></div></div>
+  </section>
+
+  <div id="scrim"></div>
+  <section id="ovSearch" class="ov glass"></section>   <!-- SearchOverlay -->
+  <section id="ovProfile" class="ov glass"></section>  <!-- ProfileOverlay -->
+  <section id="ovWifi" class="ov glass"></section>
+  <section id="ovInputs" class="ov glass"></section>
+  <section id="ovApp" class="ov glass"></section>
+  <section id="ovContent" class="ov glass"></section>
+  <section id="ovForm" class="ov glass"></section>
+  <section id="ovConfirm" class="ov glass"></section>
+  <section id="player"></section>
+
+  <div id="lens"></div>
+  <div id="toast" class="glass"><span id="toastTx"></span></div>
+</div>
+<div id="kbd">No Mac: <b>setas</b> navegar · <b>Enter</b> selecionar · <b>Esc</b> voltar · <b>espaço</b> pausar/continuar no player · clique também funciona</div>
+
+<script src="js/core/util.js?v=23"></script>
+<script src="js/core/storage.js?v=23"></script>
+<script src="js/core/store.js?v=23"></script>
+<script src="js/core/focus.js?v=23"></script>
+<script src="js/data/settings.js?v=23"></script>
+<script src="js/data/apps.js?v=23"></script>
+<script src="js/data/contents.js?v=23"></script>
+<script src="js/data/catalog.js?v=23"></script>
+<script src="js/domain/apps.js?v=23"></script>
+<script src="js/domain/contents.js?v=23"></script>
+<script src="js/services/network.js?v=23"></script>
+<script src="js/services/weather.js?v=23"></script>
+<script src="js/tmdb-chave.js?v=23"></script>
+<script src="js/services/tmdb.js?v=23"></script>
+<script src="js/services/launcher.js?v=23"></script>
+<script src="js/art/kit.js?v=23"></script>
+<script src="js/art/scene.js?v=23"></script>
+<script src="js/art/covers.js?v=23"></script>
+<script src="js/art/logos.js?v=23"></script>
+<script src="js/ui/icons.js?v=23"></script>
+<script src="js/ui/shell.js?v=23"></script>
+<script src="js/ui/home.js?v=23"></script>
+<script src="js/ui/overlays.js?v=23"></script>
+<script src="js/ui/player.js?v=23"></script>
+<script src="js/ui/pages.js?v=23"></script>
+<script src="js/main.js?v=23"></script>
+</body>
+</html>

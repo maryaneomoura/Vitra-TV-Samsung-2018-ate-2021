@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vitra — teste de resoluções</title>
+<style>
+body{margin:0;background:#05070d;color:#C9CED8;font:14px Arial,sans-serif;padding:16px}
+.box{display:inline-block;vertical-align:top;margin:0 16px 16px 0}
+.frame{position:relative;overflow:hidden;border:1px solid #334}
+iframe{border:0;transform-origin:0 0;position:absolute;left:0;top:0}
+</style></head><body>
+<div id="out"></div>
+<script>
+// Renderiza o Vitra de verdade em cada resolução e reduz só para caber nesta página.
+var sizes=[[3840,2160],[2560,1440],[1920,1080],[1366,768]], W=560;
+sizes.forEach(function(s){
+  var k=W/s[0], b=document.createElement('div'); b.className='box';
+  b.innerHTML='<div>'+s[0]+' × '+s[1]+'</div><div class="frame" style="width:'+W+'px;height:'+Math.round(s[1]*k)+'px"><iframe src="index.html?full=1" width="'+s[0]+'" height="'+s[1]+'" style="transform:scale('+k+')"></iframe></div>';
+  document.getElementById('out').appendChild(b);
+});
+</script></body></html>

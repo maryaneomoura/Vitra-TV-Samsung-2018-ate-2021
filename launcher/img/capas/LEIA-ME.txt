@@ -1,0 +1,27 @@
+CAPAS PRÓPRIAS DO VITRA
+=======================
+
+Coloque aqui imagens JPG na proporção 16:9 (ideal: 1280 x 720 pixels) com
+exatamente estes nomes. O Vitra usa cada foto que encontrar; para as que faltarem,
+continua usando a capa ilustrada gerada por código.
+
+Continuar assistindo (exemplos):
+  the-last-of-us.jpg
+  fallout.jpg
+  house-of-the-dragon.jpg
+  ruptura.jpg
+  o-problema-dos-3-corpos.jpg
+
+Catálogo de demonstração:
+  arcane.jpg
+  o-urso.jpg
+  silo.jpg
+  reacher.jpg
+  duna-a-profecia.jpg
+
+Banner (1º slide, ideal 2428 x 758, proporção do banner):
+  destaque-tv-plus.jpg
+
+Use imagens que você tenha direito de usar (ex.: fotos suas ou imagens
+licenciadas). As capas oficiais das séries pertencem aos estúdios.
+Depois de copiar, recarregue o Vitra.

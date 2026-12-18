@@ -1,0 +1,15 @@
+# nunca publicar
+*.wgt
+*.p12
+*.pfx
+certificado/
+SamsungCertificate/
+author.p12
+distributor.p12
+senha*.txt
+.env
+build/
+.DS_Store
+# logos oficiais e fotos próprias ficam só no seu computador
+launcher/img/logos/
+launcher/img/fundos/*.jpg
