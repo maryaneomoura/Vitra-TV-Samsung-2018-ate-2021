@@ -12,13 +12,15 @@ numa Smart TV Samsung **UN50NU7100** (2018, Tizen 4.0) usando o **Claude Code** 
 > ⚠️ Projeto pessoal e educacional. Não é da Samsung nem endossado por ela. Nada aqui faz root, mexe no firmware
 > ou remove apps do sistema. Tudo é reversível.
 
-![Tela inicial do Vitra](docs/previa/01-inicio.jpg)
+![Tela inicial do Vitra](docs/previa/00-inicio-completo.jpg)
 
-| Detalhes de um app | Todos os apps | Configurações |
-|---|---|---|
-| ![Detalhes de um app](docs/previa/02-detalhe.jpg) | ![Página de apps](docs/previa/03-apps.jpg) | ![Configurações](docs/previa/04-configuracoes.jpg) |
+<sub>Tela inicial com tudo ativado: logos dos apps em imagem e banner com destaques do TMDB.</sub>
 
-<sub>Prévias em 1920×1080 desta versão do repositório (sem logos oficiais nem fotos próprias: as marcas aparecem em desenho
+| Versão do repositório | Detalhes de um app | Todos os apps | Configurações |
+|---|---|---|---|
+| ![Tela inicial sem extras](docs/previa/01-inicio.jpg) | ![Detalhes de um app](docs/previa/02-detalhe.jpg) | ![Página de apps](docs/previa/03-apps.jpg) | ![Configurações](docs/previa/04-configuracoes.jpg) |
+
+<sub>As quatro prévias da fileira mostram esta versão do repositório (sem logos oficiais nem fotos próprias: as marcas aparecem em desenho
 simplificado e o fundo é a ilustração do tema).</sub>
 
 ## O resultado
@@ -111,6 +113,8 @@ Depois, na TV: **Apps** → **1 2 3 4 5** → **Developer Mode: Off** → reinic
 - Ícones que a TV fornece para alguns apps vêm como placeholder; prefira logos próprios.
 
 ## Créditos
+
+- Imagens de filmes e séries na prévia: fornecidas pelo TMDB; direitos dos respectivos estúdios.
 
 - Filmes e séries: **TMDB** — *This product uses the TMDB API but is not endorsed or certified by TMDB.*
   Onde assistir: dados da **JustWatch**, via TMDB.
